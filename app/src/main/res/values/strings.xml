@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Panel 17</string>
+    <string name="notification_listener_label">Panel 17 Bildirim Köprüsü</string>
+
+    <!-- Panel Modes -->
+    <string name="mode_unified">Birleşik</string>
+    <string name="mode_controls">Denetimler</string>
+    <string name="mode_notifications">Bildirimler</string>
+
+    <!-- Header & Desktop -->
+    <string name="desktop_pull_hint">Paneli açmak için aşağı kaydırın</string>
+    <string name="open_panel_button">Paneli Aç</string>
+    <string name="collapse_panel_cd">Paneli daralt</string>
+    <string name="edit_tiles_cd">Kareleri düzenle</string>
+    <string name="panel_settings_cd">Panel ayarları</string>
+    <string name="system_settings_cd">Sistem ayarlarını aç</string>
+    <string name="power_menu_cd">Güç ve oturum menüsü</string>
+
+    <!-- Sliders & Media -->
+    <string name="brightness_label">Parlaklık</string>
+    <string name="media_volume_label">Medya sesi</string>
+    <string name="ring_volume_label">Zil sesi</string>
+    <string name="audio_output_speaker">Telefon hoparlörü</string>
+    <string name="media_card_title">Ses Önizleme</string>
+    <string name="media_card_subtitle">Android 17 Sistem Sesleri</string>
+    <string name="media_play_cd">Oynat veya duraklat</string>
+    <string name="media_prev_cd">Önceki parça</string>
+    <string name="media_next_cd">Sonraki parça</string>
+
+    <!-- Quick Settings Tile Labels -->
+    <string name="tile_internet">İnternet</string>
+    <string name="tile_bluetooth">Bluetooth</string>
+    <string name="tile_flashlight">Fener</string>
+    <string name="tile_dnd">Rahatsız Etmeyin</string>
+    <string name="tile_auto_rotate">Otomatik döndür</string>
+    <string name="tile_dark_theme">Karanlık tema</string>
+    <string name="tile_battery_saver">Pil tasarrufu</string>
+    <string name="tile_location">Konum</string>
+    <string name="tile_airplane">Uçak modu</string>
+    <string name="tile_hotspot">Ortak erişim</string>
+    <string name="tile_sound_mode">Ses modu</string>
+    <string name="tile_night_light">Gece ışığı</string>
+
+    <!-- Notifications Section -->
+    <string name="notifications_title">Bildirimler</string>
+    <string name="clear_all">Tümünü temizle</string>
+    <string name="send_test_notification">Test bildirimi</string>
+    <string name="notification_access_title">Canlı bildirim erişimi</string>
+    <string name="notification_access_desc">Diğer uygulamalardan gelen gerçek bildirimleri bu Android 17 panelinde yönetmek için izin verin.</string>
+    <string name="grant_access">İzin Ver</string>
+    <string name="notification_empty_title">Bildirim yok</string>
+    <string name="notification_empty_desc">Yeni bildirimler geldiğinde burada gruplanmış ve etkileşimli kartlar olarak görünür.</string>
+    <string name="dismiss_notification_cd">Bildirimi kapat</string>
+    <string name="expand_notification_cd">Bildirimi genişlet</string>
+
+    <!-- Editor & Settings -->
+    <string name="editor_title">Kareleri Düzenle</string>
+    <string name="editor_subtitle">Android 17 boyutlandırma ve sıralama</string>
+    <string name="editor_reset">Varsayılana sıfırla</string>
+    <string name="editor_done">Bitti</string>
+    <string name="tile_size_wide">2×1 Geniş</string>
+    <string name="tile_size_compact">1×1 Kompakt</string>
+
+    <string name="settings_title">Panel 17 Ayarları</string>
+    <string name="settings_theme_label">Görünüm Modu</string>
+    <string name="theme_system">Sistem</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="theme_light">Açık</string>
+    <string name="settings_split_label">Varsayılan Panel Düzeni</string>
+    <string name="settings_transparency_label">Cam Şeffaflığı</string>
+    <string name="settings_haptics_label">Dokunsal Geri Bildirim</string>
+    <string name="settings_show_media_label">Medya Denetim Kartı</string>
+
+    <!-- Accessibility Global Trigger -->
+    <string name="accessibility_service_label">Panel 17 Hızlı Erişim</string>
+    <string name="accessibility_service_summary">Uygulama dışındayken üst kenardan kaydırarak Panel 17\'yi açar.</string>
+    <string name="accessibility_service_description">Panel 17, uygulamadan çıktığınızda bile ekranın üst kenarından kaydırarak veya erişilebilirlik düğmesiyle Android 17 kontrol ve bildirim panelini açmak için bu izni kullanır. Kişisel ekran içeriği okunmaz veya toplanmaz.</string>
+    <string name="accessibility_banner_title">Uygulama Dışından Paneli Aç</string>
+    <string name="accessibility_banner_desc">Erişilebilirlik izni vererek ana ekranda veya başka uygulamalardayken üst kenardan Panel 17\'yi aşağı çekebilirsiniz.</string>
+    <string name="accessibility_enable_button">İzin Ver</string>
+    <string name="accessibility_active_badge">Her Yerden Erişim Aktif</string>
+    <string name="settings_edge_trigger_label">Üst Kenar Tetikleyici Konumu</string>
+    <string name="edge_center">Orta</string>
+    <string name="edge_right">Sağ Üst</string>
+    <string name="edge_left">Sol Üst</string>
+    <string name="settings_edge_visible_label">Kenar Tutamacını Göster</string>
+    <string name="settings_custom_status_bar_label">Android 17 Durum Çubuğu</string>
+    <string name="settings_custom_status_bar_desc">Erişilebilirlik ile sistem durum çubuğunu Android 17 stiliyle değiştirir</string>
+    <string name="settings_status_bar_style_label">Durum Çubuğu Görünümü</string>
+    <string name="status_style_dark_glass">Koyu Cam</string>
+    <string name="status_style_adaptive">Tema Uyumlu</string>
+    <string name="status_style_pills">Yüzen Kapsül</string>
+</resources>

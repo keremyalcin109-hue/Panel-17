@@ -1,0 +1,6 @@
+{
+  "name": "Panel 17",
+  "description": "Saf Android 17 tasarım diline sahip etkileşimli kontrol merkezi ve bildirim paneli uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
